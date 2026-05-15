@@ -1,0 +1,95 @@
+{
+    "pages": [
+        {
+            "path": "pages/login/login",
+            "style": {
+                "navigationBarTitleText": "登录",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/index/index",
+            "style": {
+                "navigationBarTitleText": "首页"
+            }
+        },
+        {
+            "path": "pages/profile/profile",
+            "style": {
+                "navigationBarTitleText": "个人信息"
+            }
+        },
+        {
+            "path": "pages/registration/registration",
+            "style": {
+                "navigationBarTitleText": "学期注册"
+            }
+        },
+        {
+            "path": "pages/status/status",
+            "style": {
+                "navigationBarTitleText": "学籍变更"
+            }
+        },
+        {
+            "path": "pages/education/education",
+            "style": {
+                "navigationBarTitleText": "学历信息"
+            }
+        },
+        {
+            "path": "pages/awards/awards",
+            "style": {
+                "navigationBarTitleText": "获奖情况"
+            }
+        },
+        {
+            "path": "pages/papers/papers",
+            "style": {
+                "navigationBarTitleText": "论文情况"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "white",
+        "navigationBarTitleText": "研究生学籍管理系统",
+        "navigationBarBackgroundColor": "#409eff",
+        "backgroundColor": "#f5f7fa"
+    },
+    "tabBar": {
+        "color": "#999999",
+        "selectedColor": "#409eff",
+        "backgroundColor": "#ffffff",
+        "borderStyle": "black",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "text": "首页",
+                "iconPath": "static/icons/home.png",
+                "selectedIconPath": "static/icons/home-active.png"
+            },
+            {
+                "pagePath": "pages/registration/registration",
+                "text": "注册",
+                "iconPath": "static/icons/edit.png",
+                "selectedIconPath": "static/icons/edit-active.png"
+            },
+            {
+                "pagePath": "pages/profile/profile",
+                "text": "我的",
+                "iconPath": "static/icons/user.png",
+                "selectedIconPath": "static/icons/user-active.png"
+            }
+        ]
+    },
+    "condition": {
+        "current": 0,
+        "list": [
+            {
+                "name": "登录页",
+                "path": "pages/login/login",
+                "query": ""
+            }
+        ]
+    }
+}
