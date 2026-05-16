@@ -1,0 +1,146 @@
+{
+    "pages": [
+        {
+            "path": "pages/login/login",
+            "style": {
+                "navigationBarTitleText": "登录",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/index/index",
+            "style": {
+                "navigationBarTitleText": "首页"
+            }
+        },
+        {
+            "path": "pages/scholarship/list",
+            "style": {
+                "navigationBarTitleText": "奖学金申请"
+            }
+        },
+        {
+            "path": "pages/scholarship/apply",
+            "style": {
+                "navigationBarTitleText": "申请奖学金"
+            }
+        },
+        {
+            "path": "pages/stipend/list",
+            "style": {
+                "navigationBarTitleText": "助学金申请"
+            }
+        },
+        {
+            "path": "pages/assistant/list",
+            "style": {
+                "navigationBarTitleText": "助理岗位"
+            }
+        },
+        {
+            "path": "pages/assistant/apply",
+            "style": {
+                "navigationBarTitleText": "申请岗位"
+            }
+        },
+        {
+            "path": "pages/political/index",
+            "style": {
+                "navigationBarTitleText": "政治面貌"
+            }
+        },
+        {
+            "path": "pages/loan/index",
+            "style": {
+                "navigationBarTitleText": "助学贷款"
+            }
+        },
+        {
+            "path": "pages/loan/apply",
+            "style": {
+                "navigationBarTitleText": "贷款申请"
+            }
+        },
+        {
+            "path": "pages/leave/list",
+            "style": {
+                "navigationBarTitleText": "请假申请"
+            }
+        },
+        {
+            "path": "pages/leave/apply",
+            "style": {
+                "navigationBarTitleText": "新建请假"
+            }
+        },
+        {
+            "path": "pages/mine/mine",
+            "style": {
+                "navigationBarTitleText": "我的"
+            }
+        },
+        {
+            "path": "pages/admin/scholarship-review",
+            "style": {
+                "navigationBarTitleText": "奖助审核"
+            }
+        },
+        {
+            "path": "pages/admin/assistant-review",
+            "style": {
+                "navigationBarTitleText": "助理审核"
+            }
+        },
+        {
+            "path": "pages/admin/loan-review",
+            "style": {
+                "navigationBarTitleText": "贷款审核"
+            }
+        },
+        {
+            "path": "pages/admin/leave-review",
+            "style": {
+                "navigationBarTitleText": "请假审核"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "white",
+        "navigationBarTitleText": "研究生管理系统",
+        "navigationBarBackgroundColor": "#409eff",
+        "backgroundColor": "#f5f7fa"
+    },
+    "tabBar": {
+        "color": "#7A7E83",
+        "selectedColor": "#409eff",
+        "borderStyle": "black",
+        "backgroundColor": "#ffffff",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "iconPath": "static/tabbar/home.png",
+                "selectedIconPath": "static/tabbar/home-active.png",
+                "text": "首页"
+            },
+            {
+                "pagePath": "pages/scholarship/list",
+                "iconPath": "static/tabbar/scholarship.png",
+                "selectedIconPath": "static/tabbar/scholarship-active.png",
+                "text": "奖助"
+            },
+            {
+                "pagePath": "pages/leave/list",
+                "iconPath": "static/tabbar/leave.png",
+                "selectedIconPath": "static/tabbar/leave-active.png",
+                "text": "请假"
+            },
+            {
+                "pagePath": "pages/mine/mine",
+                "iconPath": "static/tabbar/mine.png",
+                "selectedIconPath": "static/tabbar/mine-active.png",
+                "text": "我的"
+            }
+        ]
+    },
+    "uniIdRouter": {}
+}
