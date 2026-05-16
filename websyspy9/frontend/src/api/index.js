@@ -1,0 +1,13 @@
+// API 入口文件
+export * from './auth'
+export * from './users'
+export * from './roles'
+export * from './permissions'
+export * from './departments'
+export * from './menus'
+export * from './semesters'
+export * from './teachers'
+export * from './students'
+export * from './classrooms'
+export * from './courses'
+export * from './templates'
