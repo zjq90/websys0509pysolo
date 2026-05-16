@@ -1,0 +1,78 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "研究生管理系统"
+			}
+		},
+		{
+			"path": "pages/disciplines/list",
+			"style": {
+				"navigationBarTitleText": "学科列表"
+			}
+		},
+		{
+			"path": "pages/theses/list",
+			"style": {
+				"navigationBarTitleText": "论文管理"
+			}
+		},
+		{
+			"path": "pages/statistics/index",
+			"style": {
+				"navigationBarTitleText": "数据统计"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "研究生管理系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#409eff",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home-active.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/disciplines/list",
+				"iconPath": "static/book.png",
+				"selectedIconPath": "static/book-active.png",
+				"text": "学科"
+			},
+			{
+				"pagePath": "pages/theses/list",
+				"iconPath": "static/file.png",
+				"selectedIconPath": "static/file-active.png",
+				"text": "论文"
+			},
+			{
+				"pagePath": "pages/profile/index",
+				"iconPath": "static/user.png",
+				"selectedIconPath": "static/user-active.png",
+				"text": "我的"
+			}
+		]
+	}
+}
