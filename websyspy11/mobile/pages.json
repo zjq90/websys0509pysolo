@@ -1,0 +1,93 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "default",
+        "navigationBarBackgroundColor": "#409eff",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tabbar/home",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/tabbar/attendance",
+      "style": {
+        "navigationBarTitleText": "考勤"
+      }
+    },
+    {
+      "path": "pages/tabbar/leave",
+      "style": {
+        "navigationBarTitleText": "请假"
+      }
+    },
+    {
+      "path": "pages/tabbar/mine",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/checkin/checkin",
+      "style": {
+        "navigationBarTitleText": "打卡"
+      }
+    },
+    {
+      "path": "pages/leave/apply",
+      "style": {
+        "navigationBarTitleText": "申请请假"
+      }
+    },
+    {
+      "path": "pages/meetings/detail",
+      "style": {
+        "navigationBarTitleText": "会议详情"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#409eff",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/tabbar/home",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/tabbar/attendance",
+        "iconPath": "static/tabbar/attendance.png",
+        "selectedIconPath": "static/tabbar/attendance-active.png",
+        "text": "考勤"
+      },
+      {
+        "pagePath": "pages/tabbar/leave",
+        "iconPath": "static/tabbar/leave.png",
+        "selectedIconPath": "static/tabbar/leave-active.png",
+        "text": "请假"
+      },
+      {
+        "pagePath": "pages/tabbar/mine",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-active.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "研究生考勤",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+}
