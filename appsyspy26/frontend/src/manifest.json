@@ -1,0 +1,15 @@
+{
+  "name": "包租婆收租",
+  "appid": "__UNI__LANDLORD",
+  "description": "专为个人房东设计的轻量化收租APP",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "包租婆收租",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "vueVersion": "3"
+}

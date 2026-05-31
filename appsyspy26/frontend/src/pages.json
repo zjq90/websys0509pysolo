@@ -1,0 +1,152 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "收租助手",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/property/list",
+      "style": {
+        "navigationBarTitleText": "房源管理",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/property/add",
+      "style": {
+        "navigationBarTitleText": "添加房源",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/property/detail",
+      "style": {
+        "navigationBarTitleText": "房源详情",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tenant/list",
+      "style": {
+        "navigationBarTitleText": "租客管理",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tenant/add",
+      "style": {
+        "navigationBarTitleText": "添加租客",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tenant/detail",
+      "style": {
+        "navigationBarTitleText": "租客详情",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/bill/list",
+      "style": {
+        "navigationBarTitleText": "账单管理",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/bill/detail",
+      "style": {
+        "navigationBarTitleText": "账单详情",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/reminder/list",
+      "style": {
+        "navigationBarTitleText": "收租提醒",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/reminder/send",
+      "style": {
+        "navigationBarTitleText": "批量催缴",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/utility/list",
+      "style": {
+        "navigationBarTitleText": "水电燃气",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/maintenance/list",
+      "style": {
+        "navigationBarTitleText": "维修备忘",
+        "navigationBarBackgroundColor": "#e53935",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#e53935",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/property/list",
+        "text": "房源",
+        "iconPath": "static/tab-property.png",
+        "selectedIconPath": "static/tab-property-active.png"
+      },
+      {
+        "pagePath": "pages/bill/list",
+        "text": "账单",
+        "iconPath": "static/tab-bill.png",
+        "selectedIconPath": "static/tab-bill-active.png"
+      },
+      {
+        "pagePath": "pages/reminder/list",
+        "text": "提醒",
+        "iconPath": "static/tab-reminder.png",
+        "selectedIconPath": "static/tab-reminder-active.png"
+      },
+      {
+        "pagePath": "pages/tenant/list",
+        "text": "租客",
+        "iconPath": "static/tab-tenant.png",
+        "selectedIconPath": "static/tab-tenant-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "收租助手",
+    "navigationBarBackgroundColor": "#e53935",
+    "backgroundColor": "#f5f5f5"
+  }
+}

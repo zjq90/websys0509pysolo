@@ -1,0 +1,151 @@
+$primary-color: #e53935;
+$success-color: #43a047;
+$warning-color: #fb8c00;
+$danger-color: #e53935;
+$info-color: #1976d2;
+
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-muted: #999999;
+
+$bg-color: #f5f5f5;
+$card-bg: #ffffff;
+$border-color: #e0e0e0;
+
+$font-size-lg: 40rpx;
+$font-size-md: 32rpx;
+$font-size-sm: 28rpx;
+$font-size-xs: 24rpx;
+
+$spacing-xs: 10rpx;
+$spacing-sm: 20rpx;
+$spacing-md: 30rpx;
+$spacing-lg: 40rpx;
+
+$radius-sm: 8rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+
+.status-unpaid {
+  color: $danger-color;
+  background-color: #ffebee;
+}
+
+.status-paid {
+  color: $success-color;
+  background-color: #e8f5e9;
+}
+
+.status-partial {
+  color: $warning-color;
+  background-color: #fff3e0;
+}
+
+.status-vacant {
+  color: $info-color;
+  background-color: #e3f2fd;
+}
+
+.status-rented {
+  color: $success-color;
+  background-color: #e8f5e9;
+}
+
+.card {
+  background-color: $card-bg;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  margin-bottom: $spacing-md;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.05);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20rpx 40rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-md;
+  font-weight: 500;
+  border: none;
+  
+  &-primary {
+    background-color: $primary-color;
+    color: #fff;
+  }
+  
+  &-success {
+    background-color: $success-color;
+    color: #fff;
+  }
+  
+  &-warning {
+    background-color: $warning-color;
+    color: #fff;
+  }
+  
+  &-outline {
+    background-color: transparent;
+    border: 2rpx solid $primary-color;
+    color: $primary-color;
+  }
+}
+
+.tag {
+  display: inline-block;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+.text-primary {
+  color: $primary-color;
+}
+
+.text-success {
+  color: $success-color;
+}
+
+.text-warning {
+  color: $warning-color;
+}
+
+.text-danger {
+  color: $danger-color;
+}
+
+.text-muted {
+  color: $text-muted;
+}
+
+.text-lg {
+  font-size: $font-size-lg;
+}
+
+.text-sm {
+  font-size: $font-size-sm;
+}
+
+.text-xs {
+  font-size: $font-size-xs;
+}
